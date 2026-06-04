@@ -1,0 +1,23 @@
+# Binaries
+little-plane
+*.exe
+
+# Config files with credentials
+config.yaml
+config.yml
+*.local.yaml
+*.local.yml
+.little-plane.yaml
+
+# Go build artifacts
+*.o
+*.a
+*.so
+
+# Module download cache
+vendor/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo

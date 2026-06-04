@@ -1,0 +1,27 @@
+# little-plane configuration
+# Copy this file to config.yaml (or ~/.little-plane.yaml) and fill in your credentials.
+
+server:
+  # Protocol: imap or pop3
+  protocol: imap
+
+  # Mail server hostname
+  host: imap.gmail.com
+
+  # Port — common defaults:
+  #   IMAP with SSL : 993
+  #   IMAP plain    : 143
+  #   POP3 with SSL : 995
+  #   POP3 plain    : 110
+  port: 993
+
+  # Use SSL/TLS (recommended)
+  ssl: true
+
+  # Your full email address
+  username: your@email.com
+
+  # Password or app-specific password
+  # For Gmail with 2FA, generate an App Password:
+  #   https://myaccount.google.com/apppasswords
+  password: your-password-here
